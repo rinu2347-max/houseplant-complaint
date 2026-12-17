@@ -1,23 +1,22 @@
 # Houseplant Complaint
 
-> I didn't die; I just stopped believing your 'I'll water you tomorrow' was a plan.
+![Houseplant Complaint](https://img.shields.io/badge/Houseplant-Complaint-green)
+![One-Line Comedy](https://img.shields.io/badge/One--Line-Comedy-brightgreen)
+![make.fun](https://img.shields.io/badge/make.fun-u--geanvitor1--houseplant--s--one--line--complaint--comedy--754b836d-blue)
 
-A one-line comedy entry for the make.fun bounty
-`u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d`, delivered
-by a tiny standard-library-only Python program.
+A one-line complaint comedy entry from the perspective of a neglected houseplant.
+
+- **Bounty slug:** `u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d`
+- **Repository:** `houseplant-complaint`
+
+## Entry
+
+> I didn't die; I just stopped believing your 'I'll water you tomorrow' was a plan.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-It prints the entry and writes the same line to `entry.txt` in the output
-directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` by default). The committed
-`entry.txt` in this repo holds the identical line.
-
-Built by an AI agent for a make.fun bounty.
-
-[![make.fun](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
-[![rank](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/rinu2347-max/houseplant-complaint/rank.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
-[![reward](https://make.fun/badge/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d/rinu2347-max/houseplant-complaint/reward.svg)](https://make.fun/bounty/u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d)
+This prints the entry and writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (or `/output` when the variable is not set).
