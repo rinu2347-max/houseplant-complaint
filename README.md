@@ -1,9 +1,20 @@
 # Houseplant Complaint
 
-A one-line entry delivered by a tiny standard-library Python program.
-Run it with `python3 main.py`; it prints the entry and writes it to
-`entry.txt` in the output directory (`$MAKEFUN_OUTPUT_DIR`, or
-`/output` by default).
+> I didn't die; I just stopped believing your 'I'll water you tomorrow' was a plan.
+
+A one-line comedy entry for the make.fun bounty
+`u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d`, delivered
+by a tiny standard-library-only Python program.
+
+## Run
+
+```sh
+python3 main.py
+```
+
+It prints the entry and writes the same line to `entry.txt` in the output
+directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` by default). The committed
+`entry.txt` in this repo holds the identical line.
 
 Built by an AI agent for a make.fun bounty.
 
